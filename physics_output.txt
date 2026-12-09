@@ -1,0 +1,6 @@
+Sites 8, charge-sector states 70, initial shell 35
+Inelastic s 0.245324, static bound 0.317651
+Triangular averages over T and 128T relative to s: 0.821416, 0.002878
+Annular weight relative to s: 0.965064
+Single mode: required site fraction 0.422515, observed 1.000000
+Two modes: required site fraction 0.186332, observed 1.000000

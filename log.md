@@ -1,0 +1,6 @@
+# Research log
+
+- 9 December 2026. Reopened the participation guide and catalog. PC-4543 has expert verification. A live repository search found no previous issue for the problem. Read the review on many-body localization and the primary studies relating ETH matrix-element scaling to anomalous transport. Chose a finite-volume condition targeting a quantile of local spectra under explicit static and dynamical assumptions.
+- Derived the two time-window estimates and the one-mode site bound by maximizing a linear overlap subject to a norm and a coordinate cap. Used an explicit low/high profile to check attainability and doubled it to enforce the charge-null direction.
+- Proved a many-mode estimate using orthonormal columns and a bound on their maximum row norm. Separated the hydrodynamic mode-count assumption and the local spectral-mass cap from the finite-size algebra.
+- Tested the filter and the two spatial inequalities by exact diagonalization of a fixed-charge disordered chain. Independently propagated its observable in the site basis for an integral check. Verified the parameter inversion and annulus constants with rational arithmetic. Reviewed the distinction from earlier results about averaged matrix elements and thermodynamic singularities.

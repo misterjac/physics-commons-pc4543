@@ -1,0 +1,11 @@
+# Verification and limitations
+
+The positive operator order G(B)≤G(ℝ) holds in the energy-pair representation for any stationary shell weights. The time constants follow from a normalized positive filter with an explicit side-lobe bound. For the annular claim the two filters are applied to the same ensemble and the same inelastic observable. The lower bound on local spectra uses a strict threshold so sites exactly at threshold are counted consistently.
+
+The standard-library check verifies the critical 13-site example in rational arithmetic and its charge-null 26-site realization. It tests the inversion of the site-overlap inequality at 210 exact parameter pairs, including η=1 and θ=0. The value 421/1587 for the annular fraction is strictly above one quarter. [Script](check.py) · [Output](check_output.txt)
+
+A separate calculation diagonalizes an eight-site disordered spin-1/2 XXZ ring in its 70-state, half-filled sector. The initial shell contains 35 interior energy eigenstates. All allowed final states are retained. The nonuniform spectrum has no equal-energy multiplicities in this sector, as checked at the stated tolerance. Direct integration of the observable autocorrelation using propagation in the occupation basis agrees with spectral integration to absolute tolerance 10⁻¹². The annulus contains 96.5064% of the mode's inelastic weight. The single-mode bound requires 42.2515% of sites above the selected threshold, and the two-mode bound requires 18.6332% above its respective threshold. All eight sites exceed each. This finite system checks the definitions and constants. It cannot determine an asymptotic transport exponent. [Hamiltonian and independent calculation](physics_check.py) · [Output](physics_output.txt)
+
+The proof of the many-mode result uses the trace of the compressed spectral matrix, so correlations among the mode amplitudes are allowed. Its row-norm condition must be checked for modes localized by disorder. In the single-mode example, equality concerns a Gram matrix. Constructing a microscopic finite-range model with a prescribed Gram matrix is a separate problem. A real-time lower bound at one isolated late instant or smooth ETH at each fixed L is insufficient for the exclusion.
+
+The public task specifies expert review. It supplies no executable checker.

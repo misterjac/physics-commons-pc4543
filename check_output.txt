@@ -1,0 +1,4 @@
+Sharp fraction at eta=1/4, theta=1/16: 1/13
+Charge-null doubled extremizer: 2 of 26 sites
+Exact inverse-overlap identities: 210
+Two-window guaranteed annular fraction: 421/1587

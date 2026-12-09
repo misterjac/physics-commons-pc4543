@@ -1,0 +1,56 @@
+{
+  "scope": "Redacted contribution-specific file creation events from the Codex session and complete numerical command/output replays. All commands use repository-relative paths.",
+  "development": [
+    {
+      "start_utc": "2026-12-09T14:31:16.030Z",
+      "tool": "local shell",
+      "created_files": [
+        "README.md",
+        "log.md"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T14:34:30.628Z",
+      "tool": "local shell",
+      "created_files": [
+        "proof.md",
+        "check.py"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T14:35:43.895Z",
+      "tool": "local shell",
+      "created_files": [
+        "physics_check.py"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T14:36:41.980Z",
+      "tool": "local shell",
+      "created_files": [
+        "audit.md",
+        "README.md"
+      ],
+      "contents": "See the respective files in the materials."
+    }
+  ],
+  "replay": [
+    {
+      "tool": "local shell",
+      "start_utc": "2026-12-09T14:36:42.059957+00:00",
+      "command": "python3 -I -B check.py",
+      "exit_code": 0,
+      "stdout": "Sharp fraction at eta=1/4, theta=1/16: 1/13\nCharge-null doubled extremizer: 2 of 26 sites\nExact inverse-overlap identities: 210\nTwo-window guaranteed annular fraction: 421/1587\n"
+    },
+    {
+      "tool": "local shell",
+      "start_utc": "2026-12-09T14:36:42.106782+00:00",
+      "command": "python3 -B physics_check.py",
+      "exit_code": 0,
+      "stdout": "Sites 8, charge-sector states 70, initial shell 35\nInelastic s 0.245324, static bound 0.317651\nTriangular averages over T and 128T relative to s: 0.821416, 0.002878\nAnnular weight relative to s: 0.965064\nSingle mode: required site fraction 0.422515, observed 1.000000\nTwo modes: required site fraction 0.186332, observed 1.000000\n"
+    }
+  ]
+}
